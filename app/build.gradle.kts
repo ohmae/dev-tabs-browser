@@ -6,14 +6,16 @@ plugins {
 
 android {
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 2
+        }
     }
 
     namespace = "net.mm2d.dev.tabs.browser"
     defaultConfig {
         applicationId = "net.mm2d.dev.tabs.browser"
-        minSdk = 26
-        targetSdk = 36
+        minSdk = 28
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0"
     }
@@ -50,7 +52,6 @@ kotlin {
     compilerOptions {
         jvmTarget = JvmTarget.JVM_11
     }
-    jvmToolchain(21)
 }
 
 dependencies {
